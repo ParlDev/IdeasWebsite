@@ -4,6 +4,7 @@ body {
     header {
         display: flex;
         background-color: #292f36;
+        border-bottom: 2px solid #edae49;
         img {
             height: 60px;
             aspect-ratio: 1;
@@ -20,13 +21,14 @@ body {
                 padding: 30px;
                 padding-left: 60px;
                 padding-right: 60px;
-                color: #edae49;
+                color: #fffcff;
                 font-size: 24px;
+                border-bottom: none;
             }
         }
     }
     .home-main {
-        background-color: #00c2d1;
+        background-color: #292f36;
         display: grid;
         grid-template-columns: 1fr 1fr;
         padding: 60px;
@@ -67,6 +69,7 @@ body {
     }
     footer {
         background-color: #292f36;
+        border-top: 2px solid #edae49;
         nav {
             display: flex;
             justify-content: space-around;
